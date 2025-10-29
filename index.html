@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Cafe</title>
+   
+
+    <style>
+      *{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: antiquewhite;
+}
+header{
+    width: 100%;
+    height: 60px;
+    background-color: rgb(53, 1, 1);
+    color: rgb(157, 56, 56);
+}
+header h1{
+    text-align: center;
+    padding: 10px;
+}
+#banner{
+    width: 100%;
+    height: 400px;
+    background-image: url('https://cdn.pixabay.com/photo/2017/09/04/18/39/coffee-2714970_1280.jpg');
+    background-position: center;
+    background-attachment: fixed;
+}
+.row{
+    width: 80%;
+    height: 500px;
+    background-color: rgb(61, 1, 1);
+    border-radius: 30px;
+    margin: 50px 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.col{
+    width: 250px;
+    height: 350px;
+    background-color: antiquewhite;
+    margin: 20px;
+    border-radius: 30px;
+    align-items: center;
+}
+.col img{
+    width: 80%;
+    height: 200px;
+    border-radius: 20px;
+    padding: 10px;
+}
+.col h2{
+    text-align: center;
+    padding: 10px;
+}
+.col button{
+    background-color: crimson;
+    color: azure;
+}
+.col button:hover{
+    background-color: aliceblue;
+    color: black;
+}
+.col img{
+    width: 80%;
+    height: 200px;
+    border-radius: 20px;
+    padding: 10px;
+}
+.col h2{
+    text-align: center;
+    padding: 10px;
+}
+.col button{
+    background-color: crimson;
+    color: azure;
+    padding: 5px;
+}
+.col button:hover{
+    background-color: aliceblue;
+    color: black;
+}
+.pic{
+    width: 100%;
+    height: 400px;
+    background-image: url('https://tse2.mm.bing.net/th/id/OIP.VEbcbtZuC5o2tT1emSq-1gHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3');
+    display: flex;
+    justify-content: left;
+    text-align: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 20px;
+    
+}
+.mm {
+    width: 20%;
+    height: 200px;
+   background-color: rgb(42, 17, 1);
+    margin: 50px;
+    border-radius: 30px;
+    align-items: center;
+}
+.mm h2{
+    text-align: center;
+    padding: 10px;
+    color: antiquewhite;
+}
+.mm button{
+    background-color: antiquewhite;
+    color: rgb(1, 23, 23);
+    padding: 5px;
+    
+}
+.mm button:hover{
+     background-color: rgb(219, 56, 6);
+    color: rgb(244, 239, 239);
+}
+.mm h3{
+   padding: 10px;
+    background-color: antiquewhite;
+   font-family: fantasy;
+   color: rgb(82, 3, 3);
+}
+.mm p{
+    background-color: antiquewhite;
+    padding: 5px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(88, 29, 29);
+}
+.partner-container{
+    background-color: #2f1303;
+    width: 100%;
+    height: 400px;
+}
+
+footer {
+  background-color: #160901;
+  color: blanchedalmond;
+  padding: 40px 20px 20px;
+  font-size: 1rem;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  max-width: 1200px;
+  margin: auto;
+  padding-bottom: 30px;
+}
+.footer-col {
+  flex: 1;
+  min-width: 250px;
+  margin: 10px 20px;
+}
+
+.footer-col h2,
+.footer-col h3 {
+  color: cornsilk;
+  margin-bottom: 15px;
+}
+.footer-col p,
+.footer-col a {
+  color: blanchedalmond;
+  margin-bottom: 10px;
+  line-height: 1.5;
+  text-decoration: none;
+  display: block;
+}
+
+.footer-col a:hover {
+  color: cornsilk;
+}
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col li {
+  margin-bottom: 8px;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: 15px;
+  font-size: 0.85rem;
+}
+.partner-section {
+  background-color: #85380c;
+  padding: 60px 30px;
+  color: #f2d9b0;
+}
+
+.partner-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  max-width: 1200px;
+  margin: auto;
+  flex-wrap: wrap;
+}
+.partner-icon img {
+  width: 200px;
+  height: auto;
+}
+
+.partner-content {
+  max-width: 600px;
+  padding: 20px;
+}
+.partner-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.partner-content h2 span {
+  font-family: 'Georgia', serif;
+  font-weight: bold;
+  font-size: 2.8rem;
+  color: #f7c87a;
+}
+
+.partner-content p {
+  margin: 10px 0;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+.read-more {
+  margin-top: 20px;
+  background-color: #d2ae6d;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  color: #2d1507;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.read-more:hover {
+  background-color: #f97706;
+ color: #85380c;
+}
+
+/* media queries  */
+
+@media (max-width: 400px) {
+    header h1 {
+        font-size: 1.5rem;
+        padding: 5px;
+    }
+    
+    #banner {
+        height: 250px;
+        background-attachment: scroll;
+    }
+    
+    .row {
+        width: 85%;
+        height: 900px;
+        margin: 20px auto;
+        flex-direction: column;
+        padding: 15px;
+    }
+    
+    .col {
+        width: 80%;
+        margin: 10px 0;
+        height: auto;
+        padding: 15px;
+    }
+    
+    .col img {
+        width: 90%;
+        height: 150px;
+    }
+    
+    .pic {
+        height: auto;
+        flex-direction: column;
+        padding: 10px;
+        background-attachment: scroll;
+    }
+    
+    .mm {
+        width: 80%;
+        margin: 20px auto;
+        height: auto;
+        padding: 15px;
+    }
+    .partner-icon img {
+    width: 170px; /* increased size for medium screens */
+  }
+
+  .partner-content {
+  width: 90%; /* reduced max-width for better readability */
+   padding: 20px;
+  }
+
+  .partner-content h2 {
+    font-size: 2rem;
+  }
+
+  .partner-content h2 span {
+    font-size: 2.2rem;
+  }
+
+  .partner-content p {
+    font-size: 1rem;
+  }
+ .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .footer-col {
+        min-width: 100%;
+        margin: 10px 0;
+    }
+    
+    footer {
+        padding: 20px 10px 10px;
+    }
+}
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Coffee Cafe</h1>
+    </header>
+    <main>
+        <!-- banner -->
+        <section id="banner">
+
+        </section>
+        <!-- row -->
+        
+            <sectio>
+                <div class="row">
+                    <!-- .col3  -->
+                    <div class="col"><img src="https://cdn.pixabay.com/photo/2024/10/20/14/51/coffee-9135194_1280.jpg"
+                            alt="">
+                        <h2>Freesh</h2>
+                        <button>Shop</button>
+                    </div>
+                    <div class="col">
+                        <img src="https://cdnimg.webstaurantstore.com/images/products/xxl/614198/2201502.jpg"
+                            alt="">
+                        <h2>Packed coffe</h2>
+                        <button>Shop</button>
+                    </div>
+                    <div class="col">
+                        <img src="https://mockupplanet.com/wp-content/uploads/2019/11/Free-Coffee-Branding-Coffee-Cup-Mockup-Design.jpg"
+                            alt="">
+                        <h2>coffe Decotion</h2>
+                        <button>Shop</button>
+                    </div>
+                </div>
+            </sectio>
+        
+       <section>
+        <div class="pic">
+            <div class="mm">
+            <h2>BUY COFFEE FOR YOUR ENTERPRISE NEEDS</h2>
+            <button>Shop</button>
+        </div>
+            <div class="mm">
+                <h3>HORECA</h3>
+                <p>The goodness and rich flavour of Leo Coffee can now be enjoyed in your hotels, restaurants and cafés as well. We have created a special blend for the HORECA segment.</p>
+                <p>The choicest coffee beans and high quality chicory are blended in the right proportion to mass produce strongly flavoured coffee for this segment.</p>
+            </div>
+            
+        </div>
+        </section>
+        
+    <section class="partner-section">
+      <div class="partner-container">
+        <div class="partner-icon">
+          <img src="./img.jpg" alt="Partner Icon" />
+        </div>
+        <div class="partner-content">
+          <h2><span>Partner</span> With Us</h2>
+          <p>If you are interested to join hands with us and add to our growing legacy, feel free to reach out to us.</p>
+          <p>We are always keen on discussing new ideas.</p>
+          <button class="read-more">Read More</button>
+        </div>
+      </div>
+    </section>
+
+         </main>
+          <!-- Footer -->
+  <footer>
+    <section class="footer-container">
+
+      <div class="footer-col">
+        <h2>Coffee Cafe</h2>
+        <p>
+          <a href="./insta.png" target="_blank">
+            <i class="fa-brands fa-instagram fa-fade"></i> Instagram
+          </a>
+        </p>
+        <p>
+          <a href="https://wa.me/yourphonenumber" target="_blank">
+            <i class="fa-brands fa-whatsapp fa-fade"></i> WhatsApp
+          </a>
+        </p>
+         <p>
+          <a href="" target="_blank">
+            <i class="fa-brands fa-facebook-f fa-fade"></i> Facebook
+          </a>
+        </p>
+      </div>
+        <div class="footer-col">
+        <h3>NAVIGATION</h3>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Shop</a></li>
+          <li><a href="#">Subscribe</a></li>
+          <li><a href="#">Our Story</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>INFORMATION</h3>
+        <ul>
+          <li><a href="#">Become a Channel Partner</a></li>
+          <li><a href="#">Our Stores</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Refund Policy</a></li>
+        </ul>
+      </div>
+        <div class="footer-col">
+        <h3>NEWSLETTER</h3>
+        <p>Sign up to get special offers, giveaways, and once-in-a-lifetime deals.</p>
+        <input type="email" placeholder="Enter your email address" />
+      </div>
+    </section>
+      </footer>
+</body>
+
+</html>
